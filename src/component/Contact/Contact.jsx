@@ -6,6 +6,8 @@ import https from "../https";
 import { FaPaperPlane } from "react-icons/fa";
 import video from '../../assets/imgs/sindbad_vid.mp4';
 import { useNavigate } from 'react-router-dom';
+import banner from '../../assets/banner.gif'
+
 export default function Contact() {
   useEffect(() => {
     AOS.init({ duration: 1000, once: true });
@@ -86,13 +88,14 @@ export default function Contact() {
   return (
     <section className="contact" id="contact" data-aos="fade-up">
       {/* خلفية الفيديو */}
-      <video
-        src={video}
+      <img
+        src={banner}
         muted
         autoPlay
         loop
         playsInline
-      ></video>
+        style={{width:"100%"}}
+      ></img>
 
       <div className="container">
         <div className="contact-grid">

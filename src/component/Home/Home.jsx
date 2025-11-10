@@ -9,7 +9,7 @@ import Footer from '../Footer/Footer';
 import AOS from "aos";
 import "aos/dist/aos.css";
 import logo from '../../assets/imgs/logo.svg'; 
-
+import banner from '../../assets/banner.gif'
 import { FaMedal, FaPaintBrush, FaShieldAlt, FaHeadset, FaTruck } from "react-icons/fa";
 const Home = () => {
   useEffect(() => {
@@ -130,7 +130,7 @@ const Home = () => {
             <div className="hero-images">
               <div className="hero-image-main">
                 <img
-                  src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1000&q=80"
+                  src={"https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1000&q=80"}
                   alt="مطبخ عصري كبير"
                 />
               </div>
