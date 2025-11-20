@@ -6,7 +6,7 @@ import https from "../https";
 import { FaPaperPlane } from "react-icons/fa";
 import video from '../../assets/imgs/sindbad_vid.mp4';
 import { useNavigate } from 'react-router-dom';
-import banner from '../../assets/banner.gif'
+import banner from '../../assets/banner website3.jpg'
 
 export default function Contact() {
   useEffect(() => {

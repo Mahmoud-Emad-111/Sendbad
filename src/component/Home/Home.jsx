@@ -109,9 +109,10 @@ const Home = () => {
       <marquee direction="right">
         السندباد الوكيل الحصري في عُمان لأكبر مُصنّع للمطابخ في العالم OPPEIN
       </marquee>
+      <Contact/>
 
       {/* Hero Section */}
-      <section className="hero" id="home" data-aos="fade-up">
+      {/* <section className="hero" id="home" data-aos="fade-up">
         <div className="container">
           <div className="hero-content">
             <div className="hero-text">
@@ -123,7 +124,7 @@ const Home = () => {
               <div className="hero-actions">
                 <a href="#contact" className="btn btn-secondary hero-btn">
                   <i className="fas fa-calendar-alt"></i>
-                  أحجز موعدك الأن
+                 سجل الان ولا يفوتك العرض
                 </a>
               </div>
             </div>
@@ -161,10 +162,10 @@ const Home = () => {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* About Us */}
-      <section className="about-us" id="about" data-aos="fade-up">
+      {/* <section className="about-us" id="about" data-aos="fade-up">
         <div className="container about-flex">
           <div className="about-content">
             <div className="about-features-grid">
@@ -186,7 +187,7 @@ const Home = () => {
           </div>
         </div>
       </section>
-      <Contact/>
+      <Contact/> */}
       {/* WhatsApp Button */}
       <a
         href="https://wa.me/96871155500"
