@@ -114,6 +114,7 @@ export default function Contact() {
                     value={formData.name}
                     onChange={handleChange}
                     required
+                    placeholder="ادخل الاسم بالكامل"
                   />
                 </div>
 
@@ -131,6 +132,7 @@ export default function Contact() {
                       maxLength={8}
                       value={formData.phone}
                       onChange={handleChange}
+                      placeholder="أدخل رقم الهاتف"
                       required
                       style={{ borderRadius: 6, flex: 1,borderTopLeftRadius: 0,borderBottomLeftRadius:0 }}
                       
@@ -162,6 +164,7 @@ export default function Contact() {
                     value={formData.branch}
                     onChange={handleChange}
                     required
+                    placeholder="اختر الفرع"
                   >
                     <option value="" hidden>
                       اختر الفرع
@@ -183,6 +186,7 @@ export default function Contact() {
                     value={formData.budget}
                     onChange={handleChange}
                     required
+                    placeholder="اختر الميزانية"
                   >
                     <option value="">اختر الميزانية</option>
                     <option value="من 2500 إلى 3500 ريال عماني">

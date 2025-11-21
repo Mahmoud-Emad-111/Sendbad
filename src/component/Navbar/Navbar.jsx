@@ -105,7 +105,7 @@ const Navbar = ({ url = '#contact' }) => {
             </button>
             <div className="nav-actions">
               <a href={url} className="btn btn-primary">
-احجز استشارة مجانية الان              </a>
+سجل الأن ولايفوتك الخصم</a>
             </div>
           </div>
         </nav>
